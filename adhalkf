@@ -1,0 +1,39 @@
+#include <stdio.h>
+
+int main() {
+    int idade, opcao;
+
+    printf("Digite sua idade: ");
+    scanf("%d", &idade);
+
+    // Exemplo de if e else
+    if (idade >= 18) {
+        printf("Voce e maior de idade.\n");
+    } else {
+        printf("Voce e menor de idade.\n");
+    }
+
+    printf("\nEscolha uma opcao:\n");
+    printf("1 - Bom dia\n");
+    printf("2 - Boa tarde\n");
+    printf("3 - Boa noite\n");
+    printf("Opcao: ");
+    scanf("%d", &opcao);
+
+    // Exemplo de switch
+    switch (opcao) {
+        case 1:
+            printf("Bom dia!\n");
+            break;
+        case 2:
+            printf("Boa tarde!\n");
+            break;
+        case 3:
+            printf("Boa noite!\n");
+            break;
+        default:
+            printf("Opcao invalida!\n");
+    }
+
+    return 0;
+}
